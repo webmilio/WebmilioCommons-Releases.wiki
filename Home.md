@@ -1,0 +1,1 @@
+**Webmilio's Commons** is a library I made after copy-pasting my Managers, Loaders and Network Handlers across various mods. The goal of this library is to be relatively lightweight while adding a lot of utilities for modders and no content to Terraria itself.
