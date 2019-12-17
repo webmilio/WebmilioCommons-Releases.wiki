@@ -64,9 +64,7 @@ public abstract class SpecialAchievementSpecificItem : StandardItem
 
 ```csharp
 public class TestSpecialAchievementItem : SpecialAchievementSpecificItem
-{
-    ...
-	
+{	
     public override void AddRecipes()
     {
         ModRecipe recipe = new ModRecipe(mod);
@@ -75,6 +73,6 @@ public class TestSpecialAchievementItem : SpecialAchievementSpecificItem
         recipe.AddRecipe();
     }
 }
-``` 
+```
 
 Equipping any item which implements SpecialAchievementSpecificItem will unlock the achievement.
