@@ -31,6 +31,7 @@ Empty Achievement Border (1 x 1, must be upscaled to 2 x 2) (credit to Blockaroz
 
 ![](https://github.com/webmilio/WebmilioCommons-Releases/blob/master/wiki/Achievements/AchievementEmpty.png)
 
+**The resulting png must be 130 x 64 (just like the example one).**
 
 
 ### MORE ADVANCED CONDITIONS
