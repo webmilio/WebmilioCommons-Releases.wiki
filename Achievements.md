@@ -4,7 +4,7 @@ Currently, if a user disables and re-enables a mod, the achievements which use T
 
 ### CREATING A CUSTOM ACHIEVEMENT
 
-Create a new class called `XAchievement` and place a texture in the folder with the same name as the class.
+Create a new class called `XAchievement` and **place a texture in the same folder with the same name as the class**.
 
 Example of a very simple achievement (suppose TestAchievementItem is a simple item with a crafting recipe):
 ```csharp
