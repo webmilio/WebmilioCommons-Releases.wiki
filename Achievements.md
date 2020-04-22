@@ -18,6 +18,7 @@ public class XAchievement: ModAchievement
     public override void SetDefaults()
     {
         AddCondition(ItemCraftCondition.Create((short)ModContent.ItemType<TestAchievementItem>()));
+        AddCondition(NPCKilledCondition.Create(NPCID.Tim));
     }
 }
 ```
