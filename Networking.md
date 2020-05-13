@@ -19,13 +19,12 @@ public sealed class PlayerParagliderStatePacket : ModPlayerNetworkPacket<TLoZPla
 }
 ```
 <br>
-To send the packet, you need to use
 
+To send the packet, you need to use
 ```
 if (player == Main.LocalPlayer)
     new PlayerParagliderStatePacket().Send();
 ```
-
 or you can use
 ```csharp
 this.SendIfLocal<PlayerParagliderStatePacket>();
